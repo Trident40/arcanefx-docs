@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="afx-fav-tri" x1="20" y1="14" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="52%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="afx-fav-arc" x1="14" y1="80" x2="114" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <mask id="afx-fav-cut">
+      <rect width="128" height="128" fill="#FFFFFF" />
+      <path d="M 10 82 L 118 32 L 118 45 L 10 95 Z" fill="#000000" />
+    </mask>
+  </defs>
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    mask="url(#afx-fav-cut)"
+    fill="url(#afx-fav-tri)"
+    d="M 64 14 L 108 108 L 87 108 L 76 82 L 52 82 L 41 108 L 20 108 Z M 64 41 L 56 64 L 72 64 Z"
+  />
+  <path
+    fill="url(#afx-fav-arc)"
+    d="M 16 84 L 114 38 L 106 46 L 22 86 Z"
+  />
+  <path
+    fill="url(#afx-fav-arc)"
+    d="M 14 78 A 60 26 -24 0 0 114 34 A 60 21 -24 0 1 14 78 Z"
+  />
+</svg>

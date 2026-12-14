@@ -1,0 +1,16 @@
+{
+  "name": "arcanefx-docs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Official VitePress documentation site and automated TypeScript-to-Lua API generator for ArcaneFX (arcanefx) by TRIDENT • Derivative Gaming.",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:gen-api": "node scripts/generate-lua-docs.mjs",
+    "docs:build": "node scripts/generate-lua-docs.mjs && vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
