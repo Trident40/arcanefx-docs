@@ -1,0 +1,142 @@
+:root,
+.dark {
+  /* Deep Midnight Obsidian Surfaces */
+  --vp-c-bg: #0B0E14;
+  --vp-c-bg-alt: #0F141F;
+  --vp-c-bg-elv: #131926;
+  --vp-c-bg-soft: #131926;
+
+  /* Translucent Cyan-Tinted Hairline Borders */
+  --vp-c-divider: rgba(56, 189, 248, 0.14);
+  --vp-c-border: rgba(56, 189, 248, 0.14);
+  --vp-c-gutter: rgba(56, 189, 248, 0.12);
+
+  /* Electric Cyan & Royal Violet Brand Tokens */
+  --vp-c-brand-1: #22D3EE;
+  --vp-c-brand-2: #06B6D4;
+  --vp-c-brand-3: #0891B2;
+  --vp-c-brand-soft: rgba(34, 211, 238, 0.14);
+  --afx-violet: #7C3AED;
+  --afx-violet-soft: #8B5CF6;
+
+  /* Text Hierarchy */
+  --vp-c-text-1: #F1F5F9;
+  --vp-c-text-2: #94A3B8;
+  --vp-c-text-3: #64748B;
+
+  /* Hero Title & Radial Logo Glow */
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(135deg, #FFFFFF 20%, #22D3EE 60%, #8B5CF6 100%);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(34, 211, 238, 0.25) 0%, rgba(124, 58, 237, 0.18) 50%, transparent 75%);
+  --vp-home-hero-image-filter: blur(44px);
+
+  /* Primary & Alt CTA Buttons */
+  --vp-button-brand-border: rgba(34, 211, 238, 0.35);
+  --vp-button-brand-text: #FFFFFF;
+  --vp-button-brand-bg: linear-gradient(135deg, #06B6D4 0%, #7C3AED 100%);
+  --vp-button-brand-hover-border: #22D3EE;
+  --vp-button-brand-hover-text: #FFFFFF;
+  --vp-button-brand-hover-bg: linear-gradient(135deg, #22D3EE 0%, #8B5CF6 100%);
+  --vp-button-brand-active-bg: #0891B2;
+
+  --vp-button-alt-border: rgba(56, 189, 248, 0.2);
+  --vp-button-alt-text: #E2E8F0;
+  --vp-button-alt-bg: #0F141F;
+  --vp-button-alt-hover-border: rgba(139, 92, 246, 0.45);
+  --vp-button-alt-hover-text: #22D3EE;
+  --vp-button-alt-hover-bg: #131926;
+
+  /* Obsidian Code Blocks & Inline Code */
+  --vp-code-block-bg: #080B10;
+  --vp-code-tab-bg: #0F141F;
+  --vp-code-tab-active-bar-color: #22D3EE;
+  --vp-code-copy-code-bg: rgba(15, 20, 31, 0.85);
+  --vp-code-copy-code-hover-bg: rgba(19, 25, 38, 0.95);
+  --vp-code-color: #22D3EE;
+  --vp-code-bg: rgba(34, 211, 238, 0.1);
+}
+
+/* Navbar & Sidebar Surfaces */
+.VPNavBar {
+  background-color: rgba(11, 14, 20, 0.88) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.14);
+}
+
+.VPSidebar {
+  background-color: #0F141F !important;
+  border-right: 1px solid rgba(56, 189, 248, 0.14);
+}
+
+.VPSidebarItem.is-active > .item > .link > .text {
+  color: #22D3EE;
+  font-weight: 600;
+}
+
+.VPSidebarItem.is-active > .item > .indicator {
+  background-color: #7C3AED;
+}
+
+/* Primary CTA gradient support */
+.VPButton.brand {
+  background: linear-gradient(135deg, #06B6D4 0%, #7C3AED 100%);
+  border-color: rgba(34, 211, 238, 0.35);
+}
+
+.VPButton.brand:hover {
+  background: linear-gradient(135deg, #22D3EE 0%, #8B5CF6 100%);
+  border-color: #22D3EE;
+}
+
+/* Links & Inline Code Accents */
+.vp-doc a {
+  color: #22D3EE;
+  text-decoration-color: rgba(124, 58, 237, 0.45);
+}
+
+.vp-doc a:hover {
+  color: #8B5CF6;
+  text-decoration-color: #22D3EE;
+}
+
+.vp-doc :not(pre) > code {
+  color: #22D3EE;
+  background-color: rgba(19, 25, 38, 0.95);
+  border: 1px solid rgba(56, 189, 248, 0.16);
+}
+
+/* Feature Cards with Cyan-to-Violet Hover Borders */
+.VPFeature {
+  background-color: #0F141F !important;
+  border: 1px solid rgba(56, 189, 248, 0.14) !important;
+  transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.VPFeature:hover {
+  border-color: #22D3EE !important;
+  box-shadow: 0 0 0 1px rgba(124, 58, 237, 0.38), 0 12px 32px -12px rgba(34, 211, 238, 0.18);
+  transform: translateY(-2px);
+}
+
+/* Dark Obsidian Code Block Containers with Cyan/Violet Accents */
+.vp-doc div[class*='language-'],
+.vp-block {
+  background-color: #080B10 !important;
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  border-radius: 10px;
+}
+
+.vp-doc div[class*='language-'] > span.lang {
+  color: #8B5CF6;
+}
+
+/* Callout Containers */
+.vp-doc .custom-block.tip {
+  background-color: rgba(34, 211, 238, 0.06);
+  border-color: rgba(34, 211, 238, 0.25);
+}
+
+.vp-doc .custom-block.info {
+  background-color: rgba(124, 58, 237, 0.08);
+  border-color: rgba(139, 92, 246, 0.28);
+}
